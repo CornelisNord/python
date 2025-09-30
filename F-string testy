@@ -1,0 +1,18 @@
+
+
+hostname = "SW1"
+Hostname = "R2"
+vendor = "Cisco"
+platform = "Catalyst"
+Router_platform = "8100"
+uptime = "7456"
+ios_version = "IOS XR"
+
+
+
+
+
+print(f"switch {hostname} from {vendor} is a {platform} switch.")
+
+
+print(f"Router {Hostname} from vendor {vendor} called on{Hostname} runs {ios_version} and has uptime of {uptime} / seconds.")
